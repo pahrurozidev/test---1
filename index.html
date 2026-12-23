@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Selamat tahun baru, Sri</title>
+<meta name="claude:search" content="Halaman kejutan tahun baru 2027 untuk Sri Komariyani. Pengunjung menyalakan kembang api yang membentuk nama, melihat hitung mundur, membaca surat, membuka dua belas lentera harapan, dan meluncurkan kembang api sendiri. Bergambar danau malam dengan lentera; semacam kartu ucapan digital interaktif.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--night:#052a33;--deep:#031c23;--lake:#0a4450;--coral:#ff7d6b;--glow:#ffe3b0;--ink:#fff4e6;--soft:#b9d6d6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.65 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,7vw,52px)}
+h2{font-size:clamp(30px,5vw,44px)}
+p{margin:0}
+[hidden]{display:none!important}
+section{position:relative;padding:clamp(56px,9vw,104px) max(5vw,20px)}
+.in{max-width:1040px;margin:auto}
+button,.go{font:700 17px/1.2 "Nunito Sans",system-ui,sans-serif;cursor:pointer;border:0;touch-action:manipulation}
+.go{display:inline-flex;align-items:center;min-height:52px;padding:14px 28px;border-radius:99px;background:var(--coral);color:#2b0a08;text-decoration:none}
+.go:hover{background:#ff9585}
+#hello:focus-visible{outline:0}
+:focus-visible{outline:3px solid var(--glow);outline-offset:4px}
+
+#hero{height:100vh;height:100svh;min-height:560px;padding:0;overflow:hidden;background:linear-gradient(#042630 0%,#0b5059 48%,#c9655f 76%,#ffb08a 82%)}
+#hero>svg,canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.say{position:absolute;inset:0 0 auto;padding:clamp(76px,15vh,150px) 20px 0;text-align:center;display:grid;gap:20px;justify-items:center;transition:opacity .8s}
+.say p{font-size:19px;max-width:32em}
+.show .say{opacity:0;visibility:hidden}
+#sound{position:fixed;z-index:5;top:14px;right:14px;min-height:44px;padding:10px 18px;border-radius:99px;background:#031c23;color:var(--ink);font-size:15px}
+
+#count{background:var(--coral);color:#2b0a08}
+#count .in{display:grid;gap:28px}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.nums b{display:block;font:400 clamp(44px,13vw,136px)/1 "Yeseva One",Georgia,serif;font-variant-numeric:tabular-nums lining-nums}
+
+#letter{background:var(--night)}
+.paper{max-width:680px;margin:auto;background:#fff1de;color:#33201b;padding:clamp(28px,6vw,64px);border-radius:4px;box-shadow:14px 16px 0 #02161b;display:grid;gap:18px;font-size:18px}
+.paper h2{color:#8f2f2a}
+.paper .sign{font:400 24px/1.3 "Yeseva One",Georgia,serif;color:#8f2f2a}
+
+#months{background:var(--lake)}
+#months .in{display:grid;gap:30px}
+.lead{max-width:36em;color:#d8ecea}
+.lamps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px 10px}
+.lamps button{background:none;color:var(--ink);padding:6px 0;display:grid;justify-items:center;gap:8px;font-size:15px;border-radius:12px}
+.lamps svg{width:min(84px,100%);height:auto}
+.lamps .body{fill:#15626d}.lamps .side{fill:#0f525c}.lamps .fire{fill:#2d7f89}
+.lamps .lit .body{fill:#ff9a78}.lamps .lit .side{fill:#ef7160}.lamps .lit .fire{fill:#fff0c4}
+.lamps [aria-pressed=true]{background:#063640}
+.wish{background:#063640;border-radius:16px;padding:clamp(22px,4vw,38px);min-height:190px;display:grid;gap:10px;align-content:center}
+.wish h3{font-size:28px;color:var(--glow)}
+.wish p{font-size:19px;max-width:36em}
+
+#end{min-height:100vh;min-height:100svh;overflow:hidden;background:linear-gradient(#031c23,#07404a 70%,#a8504f);display:grid;place-items:center;text-align:center;cursor:crosshair;touch-action:manipulation}
+#end .in{position:relative;display:grid;gap:22px;justify-items:center}
+@media(max-width:620px){.lamps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.say{transition:none}}
+</style>
+</head>
+<body>
+<button id="sound" hidden>Matikan musik</button>
+
+<section id="hero">
+  <svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d5716a"/><stop offset=".35" stop-color="#27616a"/><stop offset="1" stop-color="#04212a"/></linearGradient>
+      <radialGradient id="g"><stop stop-color="#ffdf9e" stop-opacity=".65"/><stop offset="1" stop-color="#ffb27a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ff8a6d"/><stop offset="1" stop-color="#ffdc97"/></linearGradient>
+    </defs>
+    <g id="stars" fill="#fff4e6"></g>
+    <path fill="#8a5560" d="M0 590C120 540 200 500 310 535S470 590 570 545 760 480 880 525 1090 575 1200 520V660H0Z"/>
+    <path fill="#365462" d="M0 612C90 575 190 590 290 605S480 560 600 598 800 610 910 570 1100 590 1200 575V660H0Z"/>
+    <path fill="#0d3a45" d="M0 628C160 606 260 632 420 624S700 612 840 628 1080 606 1200 618V650H0Z"/>
+    <g id="town" fill="#ffd994"></g>
+    <rect y="642" width="1200" height="158" fill="url(#w)"/>
+    <g id="waves" stroke-linecap="round" stroke-width="3" fill="none"></g>
+    <circle cx="560" cy="694" r="105" fill="url(#g)"/><circle cx="645" cy="694" r="105" fill="url(#g)"/>
+    <path fill="#021217" d="M430 740H775L835 800H370Z"/><path fill="#0f3a42" d="M430 740H775L780 746H425Z"/>
+    <path stroke="#0f3a42" stroke-width="3" d="M412 759H794M394 778H813"/>
+    <g id="pair"></g>
+  </svg>
+  <canvas id="c1"></canvas>
+  <div class="say" id="before">
+    <p>Untuk Sri Komariyani</p>
+    <h1>Langit malam ini menunggu kamu</h1>
+    <button class="go" id="light">Nyalakan kembang apinya</button>
+  </div>
+  <div class="say" id="after" hidden>
+    <h1 tabindex="-1" id="hello">Selamat tahun baru 2027,<br>Sri Komariyani</h1>
+    <p>Kembang api tadi buat kamu. Masih ada lagi di bawah.</p>
+    <a class="go" href="#letter">Baca suratku</a>
+  </div>
+</section>
+
+<main id="rest" hidden>
+<section id="count"><div class="in">
+  <h2 id="ct">Menuju 2027, bareng kamu</h2>
+  <div class="nums" id="nums" role="timer"></div>
+</div></section>
+
+<section id="letter"><article class="paper">
+  <h2>Sri sayang,</h2>
+  <p>Kalender berganti lagi. Sebelum sibuk dengan rencana baru, aku mau bilang terima kasih dulu.</p>
+  <p>Terima kasih sudah ada di hari yang ramai dan di hari yang biasa saja. Terima kasih sudah sabar waktu aku sedang susah dimengerti, dan tetap di sini setelahnya.</p>
+  <p>Aku tidak tahu 2027 akan seperti apa. Yang aku tahu, aku mau menjalaninya sama kamu. Kalau tahunnya baik, kita rayakan berdua. Kalau berat, kita bagi dua.</p>
+  <p>Selamat tahun baru, Sri. Aku sayang kamu.</p>
+  <p class="sign">Dari aku, yang memilih kamu lagi tahun ini</p>
+</article></section>
+
+<section id="months"><div class="in">
+  <h2>Dua belas lentera untuk 2027</h2>
+  <p class="lead">Satu harapan untuk setiap bulan. Sentuh lenteranya untuk menyalakan.</p>
+  <div class="lamps" id="lamps"></div>
+  <div class="wish" aria-live="polite"><h3 id="wm"></h3><p id="wt"></p></div>
+</div></section>
+
+<section id="end"><canvas id="c2"></canvas><div class="in">
+  <h2>Sekarang giliran kamu</h2>
+  <p>Sentuh langitnya di mana saja. Setiap sentuhan, satu harapan.</p>
+  <button class="go" id="name">Tulis nama kita di langit</button>
+</div></section>
+</main>
+
+<script>
+{
+const $=i=>document.getElementById(i), still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const R=(a,b)=>a+Math.random()*(b-a);
+
+/* ---- Isi yang mudah diganti ---- */
+const NAMA='Sri', TULISAN_AKHIR='Sri & Aku';
+const TAHUN_BARU=new Date(2027,0,1);
+const HARAPAN=[
+['Januari','Semoga kamu memulai tahun ini pelan-pelan, tanpa harus buktikan apa-apa ke siapa pun.'],
+['Februari','Semoga kamu selalu merasa disayang, juga di hari yang bukan hari spesial.'],
+['Maret','Semoga badanmu sehat dan tidurmu cukup. Kalau lupa istirahat, aku yang mengingatkan.'],
+['April','Semoga ada kabar baik yang datang waktu kamu sudah berhenti menunggunya.'],
+['Mei','Semoga kita sempat pergi berdua, walau cuma dekat dan cuma sebentar.'],
+['Juni','Semoga separuh tahun ini membuatmu bangga pada dirimu sendiri. Aku sudah bangga duluan.'],
+['Juli','Semoga kamu banyak tertawa sampai sakit perut. Aku siap jadi penyebabnya.'],
+['Agustus','Semoga kamu berani mencoba hal yang selama ini cuma kamu simpan di kepala.'],
+['September','Semoga setiap capekmu ada hasilnya, dan setiap pulangmu ada yang menyambut.'],
+['Oktober','Semoga kalau kita berselisih, kita selalu lebih cepat berbaikan.'],
+['November','Semoga orang-orang yang kamu sayangi sehat dan dekat denganmu.'],
+['Desember','Semoga di akhir tahun nanti kita melihat langit lagi, masih berdua.']];
+
+/* ---- Pemandangan ---- */
+$('stars').innerHTML=Array.from({length:90},()=>`<circle cx="${R(0,1200)|0}" cy="${R(0,430)|0}" r="${R(.7,2).toFixed(1)}" opacity="${R(.3,.9).toFixed(1)}"/>`).join('');
+$('town').innerHTML=Array.from({length:60},()=>`<circle cx="${R(0,1200)|0}" cy="${R(627,639)|0}" r="${R(1,2.4).toFixed(1)}"/>`).join('');
+$('waves').innerHTML=Array.from({length:46},()=>{const y=R(650,790),x=R(0,1200),w=R(14,70);return `<path d="M${x|0} ${y|0}h${w|0}" stroke="${y<690?'#ffb596':'#4c8a8f'}" opacity="${R(.25,.6).toFixed(2)}"/>`}).join('');
+$('pair').innerHTML=[560,645].map((x,i)=>`<g transform="translate(${x} ${i?664:654})"><path d="M-14 0Q0-34 14 0" fill="none" stroke="#021217" stroke-width="3"/><path fill="url(#l)" d="M-20 6Q-34 40-20 ${i?72:82}H20Q34 40 20 6Z"/><path fill="#e2604f" opacity=".45" d="M8 6Q18 40 8 ${i?72:82}H20Q34 40 20 6Z"/><path fill="#fff6d8" d="M0 28Q14 50 0 62Q-14 50 0 28Z"/><path fill="#021217" d="M-22 0H22V8H-22ZM-22 ${i?70:80}H22V${i?77:87}H-22Z"/></g>`).join('');
+
+/* ---- Kembang api ---- */
+const COL=['#ff7d6b','#ffe3b0','#7fe3d4','#ff9fb8','#fff4e6'];
+class Sky{
+  constructor(c){this.c=c;this.x=c.getContext('2d');this.p=[];this.on=true;
+    this.ro=new ResizeObserver(()=>this.size());this.ro.observe(c);this.size();
+    this.io=new IntersectionObserver(e=>{this.on=e[0].isIntersecting;if(this.on)this.run()});this.io.observe(c)}
+  size(){const d=Math.min(devicePixelRatio||1,2);this.w=this.c.clientWidth;this.h=this.c.clientHeight;this.c.width=this.w*d;this.c.height=this.h*d;this.x.setTransform(d,0,0,d,0,0)}
+  add(o){if(this.p.length<2600)this.p.push(o);this.run()}
+  burst(x,y,s=1){
+    const a=COL[Math.random()*5|0],b=COL[Math.random()*5|0],n=still?60:100;
+    if(still){this.x.clearRect(0,0,this.w,this.h)}
+    for(let i=0;i<n;i++){const t=R(0,6.283),v=(i%3?R(3.6,4.4):R(1.4,2.4))*s;
+      const o={x,y,vx:Math.cos(t)*v,vy:Math.sin(t)*v,l:1,d:R(.009,.017),r:R(1.2,2.3),c:i%3?a:b};
+      if(still){this.dot(x+o.vx*24,y+o.vy*24,o.r,o.c)}else this.add(o)}
+    boom()}
+  rocket(x,y,done){if(still)return done();
+    const h=this.h,t=Math.min(60,h/11);this.add({k:1,x,y:h*.92,ty:y,vy:(y-h*.92)/t,l:1,r:2.4,c:'#ffe3b0',done})}
+  launch(x,y){this.rocket(x,y,()=>this.burst(x,y,Math.min(1.25,this.w/620+.35)))}
+  write(txt,cy){
+    const W=this.w,k=document.createElement('canvas'),g=k.getContext('2d',{willReadFrequently:true});k.width=W;k.height=300;
+    let f=230;do{f-=6;g.font=`${f}px "Yeseva One",Georgia,serif`}while(g.measureText(txt).width>W*.84&&f>30);
+    g.textAlign='center';g.textBaseline='middle';g.fillText(txt,W/2,150);
+    const D=g.getImageData(0,0,W,300).data,pts=[],q=Math.max(3,Math.round(f/30));
+    for(let y=0;y<300;y+=q)for(let x=0;x<W;x+=q)if(D[(y*W+x)*4+3]>128)pts.push([x,y+cy-150]);
+    if(still)this.x.clearRect(0,0,W,this.h);
+    pts.forEach(([x,y])=>{const c=COL[Math.random()*5|0];
+      if(still)this.dot(x,y,1.7,c);else this.add({k:2,x:W/2,y:cy,tx:x,ty:y,l:1,a:0,r:R(1.2,2),c,hold:R(170,215)})});
+    boom()}
+  dot(x,y,r,c){this.x.fillStyle=c;this.x.beginPath();this.x.arc(x,y,r,0,7);this.x.fill()}
+  run(){if(this.f||!this.on||!this.p.length)return;let last=0;
+    const step=t=>{if(!this.on){this.f=0;return}
+      if(t-last<14){this.f=requestAnimationFrame(step);return}last=t;
+      const x=this.x;x.globalCompositeOperation='destination-out';x.globalAlpha=1;x.fillStyle='rgba(0,0,0,.2)';x.fillRect(0,0,this.w,this.h);x.globalCompositeOperation='source-over';
+      const old=this.p;this.p=[];
+      for(const o of old){
+        if(o.k===1){o.y+=o.vy;if(o.y<=o.ty){o.done();continue}}
+        else if(o.k===2){if(o.a++<o.hold){o.x+=(o.tx-o.x)*.085;o.y+=(o.ty-o.y)*.085}else{o.k=0;o.vx=R(-.5,.5);o.vy=R(-.3,.4);o.d=.014}}
+        else{o.x+=o.vx;o.y+=o.vy;o.vx*=.975;o.vy=o.vy*.975+.035;o.l-=o.d;if(o.l<=0)continue}
+        x.globalAlpha=o.l;this.dot(o.x,o.y,o.r,o.c);this.p.push(o)}
+      x.globalAlpha=1;
+      if(this.p.length)this.f=requestAnimationFrame(step);else{this.f=0;x.clearRect(0,0,this.w,this.h)}};
+    this.f=requestAnimationFrame(step)}
+}
+
+/* ---- Suara: Auld Lang Syne ala kotak musik ---- */
+let ac,out,on=true,next=0,ni=0;
+const TUNE='60 1,65 1.5,65 .5,65 1,69 1,67 1.5,65 .5,67 1,69 1,65 1.5,65 .5,69 1,72 1,74 3,74 1,72 1.5,69 .5,69 1,65 1,67 1.5,65 .5,67 1,69 1,65 1.5,62 .5,62 1,60 1,65 3,0 2'.split(',').map(s=>s.split(' ').map(Number));
+function note(m,t){for(const [k,v,d] of [[1,.13,1.7],[3,.03,.6]]){const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=440*2**((m+12-69)/12)*k;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g).connect(out);o.start(t);o.stop(t+d)}}
+function music(){try{ac=new (window.AudioContext||window.webkitAudioContext)();out=ac.createGain();out.connect(ac.destination);ac.resume();next=ac.currentTime+1.2;
+  setInterval(()=>{if(ac.state!=='running')return;if(next<ac.currentTime)next=ac.currentTime+.1;while(next<ac.currentTime+1.5){const [m,b]=TUNE[ni++%TUNE.length];if(m)note(m,next);next+=b*.56}},400);$('sound').hidden=false}catch(e){}}
+function boom(){if(!ac||!on)return;const n=ac.sampleRate*.5|0,b=ac.createBuffer(1,n,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n)**4;
+  const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;f.type='lowpass';f.frequency.value=420;g.gain.value=.3;s.connect(f).connect(g).connect(out);s.start()}
+$('sound').onclick=()=>{on=!on;out.gain.value=on?1:0;$('sound').textContent=on?'Matikan musik':'Nyalakan musik'};
+document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():ac.resume()});
+
+/* ---- Pembukaan ---- */
+const s1=new Sky($('c1'));
+const volley=n=>{for(let i=0;i<n;i++)setTimeout(()=>s1.launch(R(.12,.88)*s1.w,R(.12,.45)*s1.h),still?0:i*420)};
+$('light').onclick=()=>{
+  $('light').disabled=true;music();$('hero').classList.add('show');
+  s1.rocket(s1.w/2,s1.h*.33,()=>s1.write(NAMA,s1.h*.33));
+  setTimeout(()=>volley(still?1:7),still?1500:4300);
+  setTimeout(()=>{$('before').hidden=true;$('after').hidden=false;$('rest').hidden=false;$('hero').classList.remove('show');$('hello').focus({preventScroll:true})},still?2500:6400);
+};
+
+/* ---- Hitung mundur ---- */
+const U=['hari','jam','menit','detik'];
+$('nums').innerHTML=U.map(u=>`<div><b>0</b>${u}</div>`).join('');
+const B=[...$('nums').querySelectorAll('b')];let was=TAHUN_BARU-Date.now();
+function tick(){const d=TAHUN_BARU-Date.now();
+  if(d<=0){$('nums').hidden=true;$('ct').textContent='2027 sudah datang, dan aku masih sama kamu';if(was>0&&!$('rest').hidden){$('hero').scrollIntoView();volley(still?1:14)}was=d;clearInterval(iv);return}
+  was=d;const s=Math.ceil(d/1000);[s/86400|0,(s/3600|0)%24,(s/60|0)%60,s%60].forEach((v,i)=>B[i].textContent=v)}
+const iv=setInterval(tick,1000);tick();
+
+/* ---- Lentera ---- */
+$('lamps').innerHTML=HARAPAN.map(([m],i)=>`<button data-i="${i}" aria-pressed="false"><svg viewBox="0 0 80 104" aria-hidden="true"><path d="M26 16Q40-8 54 16" fill="none" stroke="#031c23" stroke-width="3"/><path class="body" d="M20 20Q2 54 20 90H60Q78 54 60 20Z"/><path class="side" d="M46 20Q60 54 46 90H60Q78 54 60 20Z"/><path class="fire" d="M38 42Q54 64 38 78Q22 64 38 42Z"/><path fill="#031c23" d="M18 14H62V22H18ZM18 88H62V96H18Z"/></svg>${m}</button>`).join('');
+const pick=b=>{for(const e of $('lamps').children)e.setAttribute('aria-pressed',e===b);b.classList.add('lit');const [m,t]=HARAPAN[b.dataset.i];$('wm').textContent=m;$('wt').textContent=t};
+$('lamps').onclick=e=>{const b=e.target.closest('button');if(b)pick(b)};
+pick($('lamps').children[0]);
+
+/* ---- Penutup ---- */
+const s2=new Sky($('c2'));
+$('end').onclick=e=>{const r=$('c2').getBoundingClientRect();
+  if(e.target.closest('#name'))s2.write(TULISAN_AKHIR,s2.h*.2);
+  else s2.launch(e.clientX-r.left,Math.min(e.clientY-r.top,s2.h*.8))};
+}
+</script>
+</body>
+</html>
